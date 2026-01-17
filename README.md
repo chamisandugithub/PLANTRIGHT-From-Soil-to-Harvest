@@ -1,105 +1,61 @@
 # 🌱 PLANTRIGHT – From Soil to Harvest  
-### 📊 Crop Recommendation Using Data Mining Techniques
+### 📊 Crop Recommendation Using Data Mining
 
 ## 🧠 Overview
-**PLANTRIGHT – From Soil to Harvest** is a data-driven agricultural analytics project developed using **R programming** and **data mining techniques**, focusing on **crop recommendation based on soil composition and climatic conditions**.
-
-The project analyzes key agricultural indicators such as **nitrogen, phosphorus, potassium levels, temperature, humidity, soil pH, and rainfall** to accurately predict the most suitable crops for cultivation. This system supports **farmers, agricultural planners, and policymakers** in making **evidence-based and sustainable farming decisions**.
-
-The dataset used was sourced from the **Indian Chamber of Food and Agriculture (ICFA)** in collaboration with **ICAR**, and is publicly available via Figshare.
+**PLANTRIGHT – From Soil to Harvest** is a data mining project developed in **R** that predicts the most suitable crop based on **soil nutrients and climatic conditions** (nitrogen, phosphorus, potassium, temperature, humidity, pH, and rainfall). The model supports **farmers and policymakers** with **data-driven crop recommendations** using the **K-Nearest Neighbors (KNN)** algorithm.
 
 ---
 
-## 🌍 Real-World Significance
-- Enables **data-driven crop selection** instead of traditional trial-and-error methods  
-- Improves **resource optimization** (water, fertilizer, labor)  
-- Supports **climate-resilient and sustainable agriculture**  
-- Reduces financial risk and crop failure  
-- Demonstrates how **data mining benefits the public agricultural sector**
+## 🎥 Project Video
+Watch the demo video showcasing the model process and results:
+
+[![Project Video](https://img.youtube.com/vi/1vLxmR7GVGV5xlFY_Ixc2B4Mwj-BqU573/0.jpg)](https://drive.google.com/file/d/1vLxmR7GVGV5xlFY_Ixc2B4Mwj-BqU573/view?usp=sharing)
+
+🔗 Video Link: https://drive.google.com/file/d/1vLxmR7GVGV5xlFY_Ixc2B4Mwj-BqU573/view?usp=sharing
+
+---
+
+## 🌍 Significance
+- Provides **data-driven crop recommendations**  
+- Improves **resource optimization** (water, fertilizer)  
+- Encourages **sustainable farming**  
+- Supports **evidence-based agricultural decisions**
 
 ---
 
 ## 🎯 Objectives
-- Analyze soil nutrients and environmental conditions affecting crop growth  
-- Apply **classification techniques** to recommend suitable crops  
-- Implement **K-Nearest Neighbors (KNN)** for predictive modeling  
-- Evaluate model performance using accuracy and statistical metrics  
-- Support sustainable and efficient agricultural decision-making  
+- Analyze soil and weather data  
+- Build a **KNN classification model**  
+- Predict the best crop for given conditions  
+- Evaluate performance using accuracy, precision, recall, and F1-score
 
 ---
 
-## 📂 Dataset Overview
-- **Dataset Name:** Crop Recommendation Dataset  
-- **Source:** ICFA & ICAR (via Figshare)  
-- **Records:** 2,200  
-- **Features:** 7 numerical variables  
-- **Target Variable:** Crop Type  
-
-### 🔢 Features
-- Nitrogen (N)  
-- Phosphorus (P)  
-- Potassium (K)  
-- Temperature (°C)  
-- Humidity (%)  
-- Soil pH  
-- Rainfall (mm)  
-
-Target labels include crops such as **rice, wheat, maize, chickpea, coconut**, and others.
-
----
-
-## 🛠️ Methodology
-1. Dataset import and exploration in **R**
-2. Data cleaning and validation (no missing values detected)
-3. **Feature standardization** using Z-score normalization
-4. Data split into **70% training / 30% testing**
-5. Model development using **K-Nearest Neighbors (KNN)**
-6. Selection of optimal **K value** using error-rate analysis
-7. Model evaluation using confusion matrix and performance metrics
-
----
-
-## 📈 Model Highlights
-- **Algorithm Used:** K-Nearest Neighbors (KNN)  
-- **Optimal K Value:** 5  
+## 📈 Key Results
+- **Model:** K-Nearest Neighbors (KNN)  
+- **Optimal K:** 5  
 - **Accuracy:** 96%  
 - **Precision:** 97.66%  
 - **Recall:** 97.27%  
-- **F1-Score:** 97.46%  
-
-### 🔍 Key Insights
-- Soil nutrients (N, P, K) strongly influence crop suitability  
-- Rainfall, humidity, and temperature significantly affect crop growth  
-- Lower K values risk overfitting; higher K values cause underfitting  
-- K = 5 provides the best balance between bias and variance  
+- **F1-Score:** 97.46%
 
 ---
 
-## 📊 Visualizations
-- **Error Rate vs. K Plot:** Used to identify the optimal number of neighbors  
-- **Confusion Matrix:** Evaluates classification accuracy  
-- **Performance Metrics:** Precision, Recall, and F1-score analysis  
+## 📊 Dataset
+- **Source:** Crop Recommendation Dataset (ICFA & ICAR)  
+- **Records:** 2,200  
+- **Features:** N, P, K, Temperature, Humidity, pH, Rainfall  
+- **Target:** Crop type (e.g., rice, wheat, maize, etc.)
 
 ---
 
-## ⚠️ Limitations
-- KNN is sensitive to feature scaling  
-- Model performance depends on selecting an optimal K value  
-- Computational cost increases with larger datasets  
+## 🛠 Methodology
+1. Imported and cleaned dataset in **R**
+2. Standardized numerical features
+3. Split into training (70%) and testing (30%)
+4. Trained **KNN model**
+5. Evaluated using confusion matrix and metrics
 
 ---
 
-## 🚀 Impact
-- **Farmers:** Higher yields and reduced crop failure risk  
-- **Policymakers:** Evidence-based agricultural planning  
-- **Environment:** Promotes sustainable and eco-friendly farming  
-- **Education:** Demonstrates real-world use of data mining in agriculture  
-
----
-
-
-## 🔑 Keywords
-Crop Recommendation, Agriculture Analytics, Data Mining, KNN, Classification, R Programming, Precision Agriculture, Sustainable Farming, Public Sector Analytics  
-
----
 
